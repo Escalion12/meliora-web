@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nombre": "Bouquet de Velas de Soja",
+    "categoria": "Más elegido",
+    "descripcion": "Arreglo floral tallado en cera de soja perfumada con notas de vainilla, coco y flores blancas. Ideal para regalar y decorar.",
+    "precio": 24500,
+    "imagen": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=800&q=80",
+    "alt": "Bouquet de velas de cera de soja en tonos pastel"
+  },
+  {
+    "id": 2,
+    "nombre": "Set Velas Margarita x3",
+    "categoria": "Línea Nórdica",
+    "descripcion": "Delicadas flores en tonos crema, rosa pastel y arena cálida que aportan textura y armonía minimalista a cualquier rincón.",
+    "precio": 14800,
+    "imagen": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=800&q=80",
+    "alt": "Set de tres velas decorativas con forma de margaritas sobre madera clara"
+  },
+  {
+    "id": 3,
+    "nombre": "Tag Difusor en Resina · Verde Palta",
+    "categoria": "Nuevo",
+    "descripcion": "Pieza colgante de resina botánica combinada con esencia concentrada para perfumar placares, textiles y ambientes pequeños.",
+    "precio": 9500,
+    "imagen": "https://images.unsplash.com/photo-1572726729207-a78d6feb18d7?auto=format&fit=crop&w=800&q=80",
+    "alt": "Tag difusor aromático artesanal de resina en tono verde palta"
+  },
+  {
+    "id": 4,
+    "nombre": "Bandeja Minimalista en Resina",
+    "categoria": "Deco Hogar",
+    "descripcion": "Bandeja ovalada en resina tono mármol crema diseñada como base para velas, perfumes o accesorios diarios.",
+    "precio": 16200,
+    "imagen": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80",
+    "alt": "Bandeja decorativa minimalista de resina en tonos claros"
+  },
+  {
+    "id": 5,
+    "nombre": "Vela Burbuja Nórdica",
+    "categoria": "Clásico",
+    "descripcion": "Clásico diseño geométrico vertido a mano en cera de soja natural con delicado aroma a sándalo y té blanco.",
+    "precio": 11900,
+    "imagen": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80",
+    "alt": "Vela decorativa de cera de soja con diseño minimalista nórdico"
+  },
+  {
+    "id": 6,
+    "nombre": "Box Regalo Meliora®",
+    "categoria": "Edición Especial",
+    "descripcion": "Caja de presentación artesanal que incluye una vela botánica, un tag difusor en resina y tarjeta dedicatoria.",
+    "precio": 29900,
+    "imagen": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=800&q=80",
+    "alt": "Box regalo Meliora con velas artesanales y packaging nórdico"
+  }
+]
