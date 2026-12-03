@@ -24,4 +24,4 @@ Ofrecer una tienda online dinámica, accesible y completamente responsiva donde 
 
 ## Demo en Vivo
 
-🔗 [Ver sitio web en GitHub Pages](https://TU-USUARIO.github.io/meliora-web/)
+🔗 [Ver sitio web en GitHub Pages](https://escalion12.github.io/meliora-web/)
